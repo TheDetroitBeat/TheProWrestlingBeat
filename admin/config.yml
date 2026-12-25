@@ -8,7 +8,7 @@ backend:
   # auth_endpoint: auth
 publish_mode: editorial_workflow
 media_folder: "content/uploads"
-public_folder: "/TheProWrestlingBeat/content/uploads"
+public_folder: "/TheProWrestlingBeat/uploads"
 site_url: "https://thedetroitbeat.github.io/TheProWrestlingBeat"
 display_url: "https://thedetroitbeat.github.io/TheProWrestlingBeat"
 collections:
