@@ -21,9 +21,9 @@ def clean(s,n=240):
 def promotion(text):
     t=(text or "").lower()
     checks=[
-      ("WWE",r"\bwwe\b|wrestlemania|royal rumble|raw|smackdown|nxt"),
-      ("AEW",r"\baew\b|all elite wrestling|dynamite|collision|rampage"),
-      ("TNA",r"\btna\b|impact wrestling|\bimpact\b"),
+      ("WWE",r"\bwwe\b|wrestlemania|royal rumble|wwe raw|wwe smackdown|wwe nxt"),
+      ("AEW",r"\baew\b|all elite wrestling|aew dynamite|aew collision|aew rampage"),
+      ("TNA",r"\btna\b|impact wrestling|tna impact"),
       ("NWA",r"\bnwa\b|national wrestling alliance"),
       ("GCW",r"\bgcw\b|game changer wrestling|bloodsport"),
       ("NJPW",r"\bnjpw\b|new japan pro wrestling"),
@@ -69,7 +69,7 @@ def load_articles():
 
 def shell(title,body,active=""):
     base="/TheProWrestlingBeat"
-    nav=[("Home",base+"/"),("News Wire",base+"/#wire"),("Originals",base+"/#originals"),("Results",base+"/results/"),("Audio",base+"/audio/"),("About",base+"/about/"),("Advertise",base+"/advertise/"),("Contact",base+"/contact/")]
+    nav=[("Home",base+"/"),("News Wire",base+"/#wire"),("Originals",base+"/#originals"),("Champions",base+"/champions/"),("Results",base+"/results/"),("Audio",base+"/audio/"),("About",base+"/about/"),("Advertise",base+"/advertise/"),("Contact",base+"/contact/")]
     links="".join(f'<a href="{href}">{label}</a>' for label,href in nav)
     base=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | The Pro Wrestling Beat</title><meta name="description" content="{esc(CFG['tagline'])}"><link rel="stylesheet" href="/TheProWrestlingBeat/site.css"></head><body><div class="topline">Independent wrestling journalism · no corporate filter</div><header class="masthead"><div class="kicker">The independent wrestling journal</div><a href="/TheProWrestlingBeat/" style="text-decoration:none;color:inherit"><h1 class="logo"><span class="the">THE</span>PRO WRESTLING <span class="beat">BEAT</span></h1></a><p class="tagline">{esc(CFG['tagline'])}</p></header><nav class="nav">{links}</nav>{body}<footer class="site-footer">THE PRO WRESTLING BEAT · Independent coverage, original opinions and links to the source. <a href="/TheProWrestlingBeat/admin/">Newsroom</a></footer></body></html>"""
     # GitHub Pages project-site paths are prefixed. Custom domains can remove this prefix later.
@@ -93,7 +93,7 @@ def main():
     cards="".join(card(x) for x in news) or '<div class="empty">The wire is warming up. Check back soon.</div>'
     originals="".join(article_card(a) for a in articles) or '<div class="empty">Original columns and match reports are coming soon. The newsroom is ready for its first story.</div>'
     filters="".join(f'<button class="{"active" if p=="All" else ""}" data-filter="{esc(p)}">{esc(p)}</button>' for p in CFG["promotions"])
-    js="""<script>document.querySelector('.filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.card[data-promotion]').forEach(c=>c.hidden=b.dataset.filter!=='All'&&c.dataset.promotion!==b.dataset.filter)});</script>"""
+    js="""<script>(()=>{const bar=document.querySelector('.filters');if(!bar)return;const cards=[...document.querySelectorAll('.news-grid .card[data-promotion]')];bar.addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b||!bar.contains(b))return;const selected=b.dataset.filter;bar.querySelectorAll('button').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b?'true':'false')});let count=0;cards.forEach(c=>{const show=selected==='All'||c.dataset.promotion===selected;c.hidden=!show;c.style.display=show?'flex':'none';if(show)count++});let empty=document.querySelector('.filter-empty');if(!empty){empty=document.createElement('p');empty.className='filter-empty empty';bar.insertAdjacentElement('afterend',empty)}empty.hidden=count>0;empty.textContent=count?'':'No '+selected+' headlines in the wire right now.'})})();</script>"""
     home=f'''<main class="wrap"><div class="issue-line"><span>Independent pro wrestling coverage</span><span>Updated {datetime.now(timezone.utc).strftime("%b %d, %Y · %H:%M UTC")}</span></div><section class="lead"><div class="lead-main"><div class="kicker">The front page</div><h2>Every ring has a story.</h2><p>From the bright lights to the bingo halls. News, analysis and independent voices from across professional wrestling.</p></div><aside class="lead-side"><div class="kicker">Our point of view</div><h3>Not just the biggest names. The whole business.</h3><p>WWE, AEW, TNA, NWA, GCW, New Japan, Ring of Honor and the independent scene. One place to keep up with all of it.</p></aside></section><section id="originals"><div class="section-title"><h2>From the editorial desk</h2><span>Original reporting & opinion</span></div><div class="original-grid">{originals}</div></section><section id="wire"><div class="section-title"><h2>The wrestling wire</h2><span>Headlines from around the business</span></div><div class="filters">{filters}</div><div class="news-grid">{cards}</div></section></main>{js}'''
     page("Home",home,"")
     # Article detail pages
