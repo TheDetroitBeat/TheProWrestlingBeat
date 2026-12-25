@@ -119,6 +119,8 @@ def main():
     shutil.copy2(ROOT/"admin/index.html",OUT/"admin/index.html")
     shutil.copy2(ROOT/"admin/config.yml",OUT/"admin/config.yml")
     shutil.copy2(ROOT/"site.css",OUT/"site.css")
+    if (ROOT/"content/uploads").exists(): shutil.copytree(ROOT/"content/uploads",OUT/"uploads",dirs_exist_ok=True)
+    if (ROOT/"content/audio/episodes").exists(): shutil.copytree(ROOT/"content/audio/episodes",OUT/"audio/episodes",dirs_exist_ok=True)
     print(f"BUILT {len(news)} headlines and {len(articles)} original articles")
 
 if __name__=="__main__": main()
