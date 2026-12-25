@@ -1,10 +1,22 @@
 # Pro Wrestling Beat TV
 
-A private Android TV / Fire TV companion app. The first build opens Baked Live in a full-screen WebView and supports basic Fire TV remote navigation.
+A private Android TV / Fire TV app for personal use. The app is separate from the public website in `docs/`.
+
+## Current app
+
+- Native Pro Wrestling Beat TV home screen (no Baked Live branding or chat).
+- Designed for a Fire TV remote and landscape television display.
+- Add and remove personal video sources; the list is saved on the Fire TV.
+- Full-screen Media3 video player with remote playback controls.
+- Supports direct HTTP/HTTPS HLS (`.m3u8`), DASH (`.mpd`) and MP4 stream URLs, subject to the stream's access rules and codec support.
+
+## Important source limitation
+
+Add a direct media-stream URL, not a normal webpage URL. A webpage containing an embedded player is not the same as a direct video stream. DRM-protected services, login-gated streams, unsupported codecs, and providers that block playback in third-party apps may not work. Only add streams you are authorized to access.
 
 ## Build
 
-The APK is built by GitHub Actions; no Android development tools are needed on the iPad.
+GitHub Actions builds the APK; no Android development tools are needed on the iPad.
 
 1. Open the repository's **Actions** tab.
 2. Select **Build Pro Wrestling Beat TV**.
@@ -13,16 +25,6 @@ The APK is built by GitHub Actions; no Android development tools are needed on t
 
 Every successful workflow run publishes a versioned prerelease with the APK attached.
 
-## Current scope
-
-- Full-screen Baked Live web experience.
-- JavaScript, browser storage and HTML5 media playback enabled.
-- Fire TV / Android TV launcher entry.
-- Back button returns through browser history; Menu reloads the page.
-- App remains separate from the website in `docs/`.
-
-This is an app shell, not a copy of Baked Live's proprietary source code. Playback and some controls depend on Baked Live's own site compatibility and the Fire TV system WebView. DRM-protected streams and unsupported embedded players may not work.
-
 ## Install
 
-Enable **Install Unknown Apps** for the app used to download/open the APK in Fire TV settings. Download the APK from the GitHub Release on the Cube using a compatible downloader/browser, then open it to install. The exact steps can vary by Fire OS version.
+The APK can be downloaded on the Fire TV Cube using Downloader. Enable **Install Unknown Apps** for Downloader in Fire TV settings, then download and open the APK from the GitHub Release.
