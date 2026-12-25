@@ -1,0 +1,44 @@
+backend:
+  name: github
+  repo: TheDetroitBeat/TheProWrestlingBeat
+  branch: main
+  # GitHub CMS login needs an OAuth provider. Configure base_url and auth_endpoint
+  # for your trusted provider before using the newsroom.
+  # base_url: https://YOUR-OAUTH-PROVIDER
+  # auth_endpoint: auth
+publish_mode: editorial_workflow
+media_folder: "content/uploads"
+public_folder: "/TheProWrestlingBeat/uploads"
+site_url: "https://thedetroitbeat.github.io/TheProWrestlingBeat"
+display_url: "https://thedetroitbeat.github.io/TheProWrestlingBeat"
+collections:
+  - name: "articles"
+    label: "Articles & Columns"
+    folder: "content/articles"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    summary: "{{title}} · {{promotion}} · {{author}}"
+    fields:
+      - { label: "Headline", name: "title", widget: "string" }
+      - { label: "URL slug", name: "slug", widget: "string" }
+      - { label: "Status", name: "status", widget: "select", options: ["draft", "published"], default: "draft" }
+      - { label: "Publication date", name: "date", widget: "datetime" }
+      - { label: "Promotion", name: "promotion", widget: "select", options: ["WWE", "AEW", "TNA", "NWA", "GCW", "NJPW", "ROH", "Independent", "Other"] }
+      - { label: "Content type", name: "category", widget: "select", options: ["News", "Analysis", "Opinion", "Column", "Feature", "Interview", "Match report"] }
+      - { label: "Author", name: "author", widget: "string", default: "The Editorial Desk" }
+      - { label: "Short summary", name: "excerpt", widget: "text" }
+      - { label: "Article", name: "body", widget: "markdown" }
+  - name: "results"
+    label: "Event Results"
+    folder: "content/results"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { label: "Event", name: "title", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime" }
+      - { label: "Promotion", name: "promotion", widget: "select", options: ["WWE", "AEW", "TNA", "NWA", "GCW", "NJPW", "ROH", "Independent"] }
+      - { label: "Results", name: "body", widget: "markdown" }
