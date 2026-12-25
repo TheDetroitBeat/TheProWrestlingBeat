@@ -15,6 +15,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      ANDROID_HOME: /usr/local/lib/android/sdk
+      ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -30,8 +33,13 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      # GitHub's Ubuntu runner already includes the Android SDK and accepted
+      # base licenses. Avoid sdkmanager --licenses, which can prompt for
+      # optional Google TV add-on licenses and fail in a non-interactive job.
+      - name: Verify Android SDK
+        run: |
+          test -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" || test -x "$ANDROID_HOME/cmdline-tools/20.0/bin/sdkmanager"
+          echo "Android SDK found at $ANDROID_HOME"
 
       - name: Build APK
         run: gradle -p firetv assembleDebug
