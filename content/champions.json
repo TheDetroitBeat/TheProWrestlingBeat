@@ -1,0 +1,352 @@
+{
+  "source_url": "https://www.thesmackdownhotel.com/roster/current-champions/",
+  "promotions": [
+    {
+      "name": "WWE",
+      "titles": [
+        {
+          "division": "Men · World",
+          "title": "Undisputed WWE Championship",
+          "champion": "Sami Zayn",
+          "note": "Won September 11, 2026"
+        },
+        {
+          "division": "Men · World",
+          "title": "World Heavyweight Championship",
+          "champion": "Roman Reigns",
+          "note": "Won April 19, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "Intercontinental Championship",
+          "champion": "Chad Gable",
+          "note": "Won December 12, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "United States Championship",
+          "champion": "Damian Priest",
+          "note": "Won December 18, 2026"
+        },
+        {
+          "division": "Women · World",
+          "title": "WWE Women's Championship",
+          "champion": "Tiffany Stratton",
+          "note": "Won November 7, 2026"
+        },
+        {
+          "division": "Women · World",
+          "title": "Women's World Championship",
+          "champion": "Liv Morgan",
+          "note": "Won October 10, 2026"
+        },
+        {
+          "division": "Men · Tag Team",
+          "title": "World Tag Team Championship",
+          "champion": "Penta & Je'Von Evans",
+          "note": "Won November 7, 2026"
+        },
+        {
+          "division": "Men · Tag Team",
+          "title": "WWE Tag Team Championship",
+          "champion": "The MFTs (Tama Tonga & Talla Tonga)",
+          "note": "Won August 14, 2026"
+        },
+        {
+          "division": "Women · Tag Team",
+          "title": "WWE Women's Tag Team Championship",
+          "champion": "Allies of Convenience (Alexa Bliss & Tatum Paxley)",
+          "note": "Won November 27, 2026"
+        },
+        {
+          "division": "Women · Singles",
+          "title": "Women's Intercontinental Championship",
+          "champion": "IYO SKY",
+          "note": "Won November 16, 2026"
+        },
+        {
+          "division": "Women · Singles",
+          "title": "Women's United States Championship",
+          "champion": "Jacy Jayne",
+          "note": "Won August 14, 2026"
+        }
+      ]
+    },
+    {
+      "name": "AEW",
+      "titles": [
+        {
+          "division": "Men · World",
+          "title": "AEW World Championship",
+          "champion": "MJF",
+          "note": "Won December 19, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "TNT Championship",
+          "champion": "Darby Allin",
+          "note": "Won August 30, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "International Championship",
+          "champion": "Kazuchika Okada",
+          "note": "Won August 30, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "Continental Championship",
+          "champion": "Jon Moxley",
+          "note": "Won December 27, 2025"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "National Championship",
+          "champion": "Ilja Dragunov",
+          "note": "Won November 14, 2026"
+        },
+        {
+          "division": "Women · World",
+          "title": "AEW Women's World Championship",
+          "champion": "Mercedes Moné",
+          "note": "Won August 30, 2026"
+        },
+        {
+          "division": "Women · Singles",
+          "title": "TBS Championship",
+          "champion": "Queen Aminata",
+          "note": "Won October 28, 2026"
+        },
+        {
+          "division": "Men · Tag Team",
+          "title": "AEW World Tag Team Championship",
+          "champion": "The Young Bucks",
+          "note": "Won September 26, 2026"
+        },
+        {
+          "division": "Men · Trios",
+          "title": "AEW World Trios Championship",
+          "champion": "The Dangerous New Level (Swerve Strickland, Kofi & Austin Creed)",
+          "note": "Won November 14, 2026"
+        },
+        {
+          "division": "Women · Tag Team",
+          "title": "AEW Women's World Tag Team Championship",
+          "champion": "The Brawling Birds (Jamie Hayter & Alex Windsor)",
+          "note": "Won December 19, 2026"
+        }
+      ]
+    },
+    {
+      "name": "TNA",
+      "titles": [
+        {
+          "division": "Men · World",
+          "title": "TNA World Championship",
+          "champion": "Leon Slater",
+          "note": "Won October 11, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "X Division Championship",
+          "champion": "Amazing Red",
+          "note": "Won October 11, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "International Championship",
+          "champion": "AJ Francis",
+          "note": "Won December 17, 2026"
+        },
+        {
+          "division": "Women · World",
+          "title": "Knockouts World Championship",
+          "champion": "Indi Hartwell",
+          "note": "Won October 11, 2026"
+        },
+        {
+          "division": "Men · Tag Team",
+          "title": "World Tag Team Championship",
+          "champion": "The Nemeths (Nic & Ryan Nemeth)",
+          "note": "Won August 23, 2026"
+        },
+        {
+          "division": "Women · Singles",
+          "title": "Knockouts Television Championship",
+          "champion": "Elayna Black",
+          "note": "Won December 17, 2026"
+        },
+        {
+          "division": "Women · Tag Team",
+          "title": "Knockouts World Tag Team Championship",
+          "champion": "Apex (Zoey Serrano & Shayna Baszler)",
+          "note": "Won October 11, 2026"
+        }
+      ]
+    },
+    {
+      "name": "NWA",
+      "titles": [
+        {
+          "division": "Men · World",
+          "title": "NWA Worlds Heavyweight Championship",
+          "champion": "'Thrillbilly' Silas Mason",
+          "note": "Won November 18, 2025"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "NWA National Heavyweight Championship",
+          "champion": "Bryan Idol",
+          "note": "Won August 15, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "NWA World Television Championship",
+          "champion": "Heath",
+          "note": "Won December 5, 2026"
+        },
+        {
+          "division": "Men · Junior Heavyweight",
+          "title": "NWA World Junior Heavyweight Championship",
+          "champion": "Hayden Backlund",
+          "note": "Won August 29, 2026"
+        },
+        {
+          "division": "Women · World",
+          "title": "NWA World Women's Championship",
+          "champion": "Tiffany Nieves",
+          "note": "Won May 16, 2026"
+        },
+        {
+          "division": "Women · Television",
+          "title": "NWA World Women's Television Championship",
+          "champion": "Sirena Veil",
+          "note": "Won September 12, 2026"
+        },
+        {
+          "division": "Men · Tag Team",
+          "title": "NWA World Tag Team Championship",
+          "champion": "The Country Gentlemen (AJ Cazana & KC Cazana)",
+          "note": "Won May 30, 2026"
+        }
+      ]
+    },
+    {
+      "name": "NJPW",
+      "titles": [
+        {
+          "division": "Men · World",
+          "title": "IWGP Heavyweight Championship",
+          "champion": "Yota Tsuji",
+          "note": "Won June 14, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "IWGP Global Heavyweight Championship",
+          "champion": "Gabe Kidd",
+          "note": "Won July 6, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "IWGP Junior Heavyweight Championship",
+          "champion": "YOH",
+          "note": "Won June 14, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "NEVER Openweight Championship",
+          "champion": "Aaron Wolf",
+          "note": "Won June 14, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "NJPW World Television Championship",
+          "champion": "Toru Yano",
+          "note": "Won November 19, 2026"
+        },
+        {
+          "division": "Women · Singles",
+          "title": "IWGP Women's Championship",
+          "champion": "Syuri",
+          "note": "Won October 13, 2025"
+        },
+        {
+          "division": "Men · Tag Team",
+          "title": "IWGP Tag Team Championship",
+          "champion": "Knockout Brothers (OSKAR & Yuto-Ice)",
+          "note": "Won October 6, 2026"
+        }
+      ]
+    },
+    {
+      "name": "ROH",
+      "titles": [
+        {
+          "division": "Men · World",
+          "title": "ROH World Championship",
+          "champion": "Mark Davis",
+          "note": "Won December 4, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "ROH World Television Championship",
+          "champion": "Adam Priest",
+          "note": "Won December 4, 2026"
+        },
+        {
+          "division": "Men · Singles",
+          "title": "ROH Pure Championship",
+          "champion": "Lee Moriarty",
+          "note": "Won July 26, 2024"
+        },
+        {
+          "division": "Women · World",
+          "title": "ROH Women's World Championship",
+          "champion": "Athena",
+          "note": "Won December 10, 2022"
+        },
+        {
+          "division": "Women · Singles",
+          "title": "ROH Women's World Television Championship",
+          "champion": "Mina Shirakawa",
+          "note": "Won December 4, 2026"
+        },
+        {
+          "division": "Women · Singles",
+          "title": "ROH Women's Pure Championship",
+          "champion": "Deonna Purrazzo",
+          "note": "Won December 5, 2025"
+        },
+        {
+          "division": "Men · Tag Team",
+          "title": "ROH World Tag Team Championship",
+          "champion": "El Sky Team (Místico & Máscara Dorada)",
+          "note": "Won June 26, 2026"
+        },
+        {
+          "division": "Men · Six-Man Tag Team",
+          "title": "ROH World Six-Man Tag Team Championship",
+          "champion": "The Lethal Twist (Jay Lethal, Blake Christian & Lee Johnson)",
+          "note": "Won August 21, 2026"
+        }
+      ]
+    },
+    {
+      "name": "GCW",
+      "titles": [
+        {
+          "division": "Men · World",
+          "title": "GCW World Championship",
+          "champion": "Joseph Sawyer",
+          "note": "Won August 15, 2026"
+        },
+        {
+          "division": "Men · Tag Team",
+          "title": "GCW Tag Team Championship",
+          "champion": "KJ Orso & Sam Stackhouse",
+          "note": "Won August 15, 2026"
+        }
+      ]
+    }
+  ]
+}
