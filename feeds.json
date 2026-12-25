@@ -1,0 +1,48 @@
+{
+  "site_title": "The Pro Wrestling Beat",
+  "tagline": "The stories. The matches. The business. Independent wrestling coverage without the corporate filter.",
+  "max_items": 100,
+  "max_age_days": 10,
+  "promotions": [
+    "All",
+    "WWE",
+    "AEW",
+    "TNA",
+    "NWA",
+    "GCW",
+    "NJPW",
+    "ROH",
+    "Independent",
+    "Other"
+  ],
+  "feeds": [
+    {
+      "name": "Fightful",
+      "url": "https://www.fightful.com/rss.xml"
+    },
+    {
+      "name": "Wrestling Inc.",
+      "url": "https://www.wrestlinginc.com/feed/"
+    },
+    {
+      "name": "Cageside Seats",
+      "url": "https://www.cagesideseats.com/rss/current"
+    },
+    {
+      "name": "POST Wrestling",
+      "url": "https://www.postwrestling.com/feed/"
+    },
+    {
+      "name": "Wrestlenomics",
+      "url": "https://wrestlenomics.com/feed/"
+    },
+    {
+      "name": "WrestleTalk",
+      "url": "https://wrestletalk.com/feed/"
+    },
+    {
+      "name": "411Mania Wrestling",
+      "url": "https://411mania.com/wrestling/feed/"
+    }
+  ]
+}
